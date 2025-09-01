@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Convertisseur de monnaie</title>
+</head>
+<body>
+    <div class="slide convertissor">
+        <div class="error">
+            Veuillez remplir la zone avec un nombre
+        </div>
+        <div class="inpmoney">
+            <select class="moneyType">
+                <option value="EUR" selected>€ Euros</option>
+                <option value="USD">$ Dollars US</option>
+                <option value="CAD">C$ Dollars canadien</option>
+                <option value="CHF">CHF Francs suisse</option>
+                <option value="CNY">¥ Yuan chinois</option>
+                <option value="GBP">£ Livres sterling</option>
+                <option value="JPY">¥ Yens japonais</option>
+                <option value="RUB">₽ Roubles russe</option>
+                <option value="DKK">kr Couronnes danoise</option>
+                <option value="INR">₹ Roupies indienne</option>
+            </select>
+            <input type="text" id="money" name="money">
+        </div>
+        <div class="after">
+            <select class="moneyType">
+                <option value="EUR">€ Euros</option>
+                <option value="USD" selected>$ Dollars US</option>
+                <option value="CAD">C$ Dollars canadien</option>
+                <option value="CHF">CHF Francs suisse</option>
+                <option value="CNY">¥ Yuan chinois</option>
+                <option value="GBP">£ Livres sterling</option>
+                <option value="JPY">¥ Yens japonais</option>
+                <option value="RUB">₽ Roubles russe</option>
+                <option value="DKK">kr Couronnes danoise</option>
+                <option value="INR">₹ Roupies indienne</option>
+            </select>
+            <div class="convertmoney"></div>
+        </div>
+        <button>CONVERT</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
